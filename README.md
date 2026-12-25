@@ -12,4 +12,4 @@ Un outil de tracé multisport pour la France : ski de rando, course, rando et v�
 
 TypeScript, React, MapLibre et Node, déployé avec Docker, Ansible et GitHub Actions.
 
-**[Voir le code et la documentation →](https://github.com/zhdat/cairn)**
+**[Essayer Cairn →](https://cairn.calliste.ovh)** · [Voir le code et la documentation](https://github.com/zhdat/cairn)
